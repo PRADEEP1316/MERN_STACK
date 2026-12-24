@@ -3,3 +3,6 @@
 - Uses different type of tags to structure page
 ## Tags
 
+- < > : Opening Tag
+- </ > : Closing Tag
+- < /> : Self Closing Tag
