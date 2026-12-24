@@ -7,3 +7,7 @@
 - </ > : Closing Tag
 - < /> : Self Closing Tag
 
+```HTML
+<p>Hey Everyone</p> # Paragraph tag
+<p>lorem </p> # use lorem for dummy words.Eg: lorem6 - it will give 6 words in the tag
+```
