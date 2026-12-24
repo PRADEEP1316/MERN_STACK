@@ -37,33 +37,33 @@ Teams works on a project
 - .com : Top-Level Domain/TLD
 - /  : root path
 
-    ### Protocol
-    - Set of rules/instructions
-        - http : HyperText Transfer Protocol
-        - https : HyperText Transfer Protocol Secure
-        - tcp : Transmission Control Protocol
-        - udp : User Datagram Protocol
-        - smtp : Simple Mail Transfer Protocol
-        - ftp : File Transfer Protocol
-        - ip : Internet Protocol ( IPv4 & IPv6)
+### Protocol
+- Set of rules/instructions
+    - http : HyperText Transfer Protocol
+    - https : HyperText Transfer Protocol Secure
+    - tcp : Transmission Control Protocol
+    - udp : User Datagram Protocol
+    - smtp : Simple Mail Transfer Protocol
+    - ftp : File Transfer Protocol
+    - ip : Internet Protocol ( IPv4 & IPv6)
 
-        - SSL :- Secure Socket Layer  Certification
+    - SSL :- Secure Socket Layer  Certification
 
-    ### Server/Domain Name
-    - Unique Identifier
-        - Eg: Google,Microsoft
+### Server/Domain Name
+- Unique Identifier
+    - Eg: Google,Microsoft
 
-    ### Sub-Domain Name
-    - Gmeet : **meet.** google.com
-    - Gmaps : **maps.** google.com
-    - Gmail : **mail.** google.com
-    - GDrive : **drive.** google.com
+### Sub-Domain Name
+- Gmeet : **meet.** google.com
+- Gmaps : **maps.** google.com
+- Gmail : **mail.** google.com
+- GDrive : **drive.** google.com
 
-    ### TLD (Top Level Domain)
-    - Amazon<u>.in</u>  in(India)
-    - Amazon<u>.com</u>  com(Commercial)
-    - Amazon<u>.edu</u>  edu(Education)
-    - Amazon<u>.org</u>   org(Organisation)
+### TLD (Top Level Domain)
+- Amazon<u>.in</u>  in(India)
+- Amazon<u>.com</u>  com(Commercial)
+- Amazon<u>.edu</u>  edu(Education)
+- Amazon<u>.org</u>   org(Organisation)
 
 ## Editors
 - Offline Editors
