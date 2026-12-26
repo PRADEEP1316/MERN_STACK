@@ -69,3 +69,16 @@
     ```
     ![Subscript & Superscript](./images/Sub_and_Super_Script.png)
 
+- ### Mark (Highlight something)
+    ```html
+    <!--<mark></mark> is used to highlight a text or something else.-->
+    <p>Lorem ipsum dolor <mark>sit amet consectetur.</mark></p>
+    ```
+    ![Mark Tag](./images/Marktag.png)
+
+- ### del tag
+    ```html
+    <!--use of del tag-->
+    <p>Lorem <del>Illum qui iusto </del>facere! Sequi?</p>
+    ```
+    ![Del Tag](./images/delTag.png)    
