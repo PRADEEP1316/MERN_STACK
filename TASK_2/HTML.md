@@ -23,7 +23,8 @@
 
     ```HTML
     <p>This is a paragraph tag.</p>
-    <p>lorem</p> <!-- lorem is to create a sample paragraph. We can use limit of words also like lorem6 gives 6 words-->
+    <p>lorem</p> <!-- lorem is to create a sample paragraph. We can use limit 
+    of words also like lorem6 gives 6 words-->
     ```
 - ### br
     - br tag is used to break a line
