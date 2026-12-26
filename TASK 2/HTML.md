@@ -82,3 +82,10 @@
     <p>Lorem <del>Illum qui iusto </del>facere! Sequi?</p>
     ```
     ![Del Tag](./images/delTag.png)    
+
+- ### img Tag
+    - use to add image on page.
+    ```html
+    <img src='source url/path' alt='what u want to display when image no loaded'>
+    <!--We can use height width align attributes in it-->
+    ```
