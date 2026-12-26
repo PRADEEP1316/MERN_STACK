@@ -18,7 +18,7 @@
         <h6>HELLO WORLD!</h6>
     </body>
     ```
-    ![OUTPUT](images/Headings.png)
+    ![OUTPUT](Headings.png)
 
     ⚠️ To write the contents in all the headings in a single go we can use shortcut``` CTRL + ALT + DOWN ARROW ```
     
@@ -37,7 +37,7 @@
         ```
         Output:
 
-        ![alt text](./images/LineBreak.png)
+        ![alt text](LineBreak.png)
 
 - ### hr 
     - hr tag is used to get a horizontal line
@@ -47,14 +47,14 @@
         ````
         Output:
 
-        ![Horizontal line](./images/Horizontal_line.png)
+        ![Horizontal line](Horizontal_line.png)
 - ### bold tag
     ```HTML
     <p><b>Pradeep Khichar</b></p>
     ``` 
     Output:
     
-    ![alt text](images/BoldText.png)
+    ![alt text](BoldText.png)
 
 - ### Subscript ( H<sub>2 </sub>) and Superscript (2<sup>2 </sup>)
 
@@ -67,21 +67,21 @@
     <h4>Superscript:</h4>
     <p>Einstein's famous equation is E=mc<sup>2</sup></p>
     ```
-    ![Subscript & Superscript](./images/Sub_and_Super_Script.png)
+    ![Subscript & Superscript](Sub_and_Super_Script.png)
 
 - ### Mark (Highlight something)
     ```html
     <!--<mark></mark> is used to highlight a text or something else.-->
     <p>Lorem ipsum dolor <mark>sit amet consectetur.</mark></p>
     ```
-    ![Mark Tag](./images/Marktag.png)
+    ![Mark Tag](Marktag.png)
 
 - ### del tag
     ```html
     <!--use of del tag-->
     <p>Lorem <del>Illum qui iusto </del>facere! Sequi?</p>
     ```
-    ![Del Tag](./images/delTag.png)    
+    ![Del Tag](delTag.png)    
 
 - ### img Tag
     - use to add image on page.
