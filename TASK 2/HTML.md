@@ -18,7 +18,7 @@
         <h6>HELLO WORLD!</h6>
     </body>
     ```
-    ![OUTPUT](image-1.png)
+    ![OUTPUT](images/Headings.png)
 
     ⚠️ To write the contents in all the headings in a single go we can use shortcut``` CTRL + ALT + DOWN ARROW ```
     
@@ -37,7 +37,7 @@
         ```
         Output:
 
-        ![alt text](image.png)
+        ![alt text](./images/LineBreak.png)
 
 - ### hr 
     - hr tag is used to get a horizontal line
@@ -47,11 +47,25 @@
         ````
         Output:
 
-        ![alt text](image-2.png)
+        ![Horizontal line](./images/Horizontal_line.png)
 - ### bold tag
     ```HTML
     <p><b>Pradeep Khichar</b></p>
     ``` 
     Output:
     
-    ![alt text](image-3.png)
+    ![alt text](images/BoldText.png)
+
+- ### Subscript ( H<sub>2 </sub>) and Superscript (2<sup>2 </sup>)
+    ```HTML
+     <!--SubScript-->
+    <h4>Subscript:</h4>
+    <p>Molecular formula of water is H<sub>2</sub>O</p>
+
+    <!--SuperScript-->
+    <h4>Superscript:</h4>
+    <p>Einstein's famous equation is E=mc<sup>2</sup></p>
+    ```
+    ![Subscript & Superscript](./images/Sub_and_Super_Script.png)
+
+    
