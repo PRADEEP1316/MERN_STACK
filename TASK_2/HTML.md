@@ -1,12 +1,7 @@
 # Text Formatters
 ## Tags
 - ### Headings
-    - h1
-    - h2
-    - h3
-    - h4
-    - h5
-    - h6
+    - h1, h2, h3, h4, h5, h6
 
     ``` HTML 
     <body>
@@ -18,9 +13,9 @@
         <h6>HELLO WORLD!</h6>
     </body>
     ```
-    ![OUTPUT](Headings.png)
+    ![Headings](Headings.png)
 
-    ⚠️ To write the contents in all the headings in a single go we can use shortcut``` CTRL + ALT + DOWN ARROW ```
+    - To write the contents in all the headings in a single go we can use shortcut``` CTRL + ALT + DOWN ARROW ```
     
     - **Font size:**- h1>h2>h3>h4>h5>h6
 
@@ -35,9 +30,7 @@
         ```HTML
         <p>lorem <br>Lorem2</p>
         ```
-        Output:
-
-        ![alt text](LineBreak.png)
+        ![Break Line](BreakLine.png)
 
 - ### hr 
     - hr tag is used to get a horizontal line
@@ -45,16 +38,14 @@
         <p>This is a Paragraph</p>
         <hr>
         ````
-        Output:
+        ![HorizontalLine](HorizontalLine.png)
 
-        ![Horizontal line](Horizontal_line.png)
+        
 - ### bold tag
     ```HTML
-    <p><b>Pradeep Khichar</b></p>
+    <p><b>BOLD TEXT</b></p>
     ``` 
-    Output:
-    
-    ![alt text](BoldText.png)
+    ![Bold Text](BoldText.png)
 
 - ### Subscript ( H<sub>2 </sub>) and Superscript (2<sup>2 </sup>)
 
@@ -67,21 +58,17 @@
     <h4>Superscript:</h4>
     <p>Einstein's famous equation is E=mc<sup>2</sup></p>
     ```
-    ![Subscript & Superscript](Sub_and_Super_Script.png)
+    ![SUP AND SUB SCRIPT](SUBSUPSCRIPT.png)
 
-- ### Mark (Highlight something)
+- ### Mark (Highlight something) && del tag
     ```html
     <!--<mark></mark> is used to highlight a text or something else.-->
     <p>Lorem ipsum dolor <mark>sit amet consectetur.</mark></p>
-    ```
-    ![Mark Tag](Marktag.png)
 
-- ### del tag
-    ```html
     <!--use of del tag-->
     <p>Lorem <del>Illum qui iusto </del>facere! Sequi?</p>
     ```
-    ![Del Tag](delTag.png)    
+    ![Del and Mark Tag](del&marktag.png)   
 
 - ### img Tag
     - use to add image on page.
