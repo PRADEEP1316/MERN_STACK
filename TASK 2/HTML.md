@@ -57,6 +57,7 @@
     ![alt text](images/BoldText.png)
 
 - ### Subscript ( H<sub>2 </sub>) and Superscript (2<sup>2 </sup>)
+
     ```HTML
      <!--SubScript-->
     <h4>Subscript:</h4>
@@ -68,4 +69,3 @@
     ```
     ![Subscript & Superscript](./images/Sub_and_Super_Script.png)
 
-    
