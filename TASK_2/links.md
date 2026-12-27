@@ -24,3 +24,11 @@
     <p>GitHub: github.com/abc</p>
     <p>LinkedIn: linkedin.com/in/abc</p>
 ```
+- Create a mail link
+    ```HTML
+    <a href="mailto:abc@gamil.com">abc@gmail.com</a>
+    ```
+- call 
+    ```HTML
+    <a href="tel:9636524847">9636524847</a>
+    ```
