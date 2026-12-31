@@ -83,7 +83,37 @@
 
 - Universal Selector
 - Direct Child Selector
+    - WE USE ```>``` SYMBOL BETWEEN
+    ```HTML
+        <article id="DirectChildsel">
+                    <h2>Direct Child Selectors</h2>
+                    <p><b>Paragraph 1.</b><br>  Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum ipsam odio cumque?</p>
+                    <section>
+                        <p><b>Paragraph 2.</b><br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum, harum.</p>
+                        <p><b>Paragraph 3.</b><br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum, harum.</p>
+                        <p><b>Paragraph 4.</b><br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum, harum.</p>
+                    </section>
+                    <p><b>Paragraph 5.</b><br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi voluptatum obcaecati, itaque dolor libero atque quaerat nulla iste at, recusandae neque? Ratione, mollitia veritatis?</p>
+        </article>
+    ```
+    - Here Paragraph1 ,Section , and Paragraph5 are direct child to the article and Paragraph2,3,4 are direct child to section.
+    ```CSS
+    /* 7. Direct Child Selector */
+    #DirectChildsel > p{
+        color:rgb(46, 100, 100);
+    }
+
+    ```
+    ![Direct Child](DirectChild.png)
 - Descendant Selector
+    ```CSS
+    /* 5.Descendent Selector */
+
+    #descendentsel p{
+        color:rgb(46, 100, 100);
+    }
+    ```
+    ![Descendent](descendent.png)
 - Nested Selectors
     - How to use same Style for multiple selectors?
         - we can use same style for multiple selectors by using comma between them

@@ -41,8 +41,13 @@ selectortype{
 
 /* 5.Descendent Selector */
 
-#descendentsel{
-    color:azure;
+#descendentsel p{
+    color:rgb(46, 100, 100);
+}
+
+/* 7. Direct Child Selector */
+#DirectChildsel > p{
+    color:rgb(46, 100, 100);
 }
 
 /* 7. Nested Selector */
