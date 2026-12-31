@@ -1,0 +1,53 @@
+/* 
+Selector Syntax
+selectortype{
+    propertykey: propertyvalue;
+}
+
+*/
+
+/*  1.Element Selector  */
+
+/* h2{
+    background-color: rgba(139, 136, 136, 0.607);
+} */
+
+/*  2. ID Selector  */
+/* #pid{
+    color:rgb(42, 165, 108);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#pid1{
+    color:blueviolet;
+} */
+
+/* 3. Class Selector  */
+/* .pclass1{
+    color: rgb(134, 33, 33)    ;
+}
+
+.pclass2{
+    font: bolder;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+} */
+
+/* 4.Universal Selector */
+/* *{
+    color:rgb(3, 83, 9);
+    font-style: italic;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+} */
+
+/* 5.Descendent Selector */
+
+#descendentsel{
+    color:azure;
+}
+
+/* 7. Nested Selector */
+/* How to same style for multiple selectors?  */
+/* #nested,.nested1,.nested3{
+    color:rgb(20, 1, 49);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} */
