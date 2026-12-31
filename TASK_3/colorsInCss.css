@@ -1,0 +1,15 @@
+body{
+    font-size:small;
+    color:#b5b7c6;
+    font-family:cursive;
+    text-align:center;
+    text-decoration: dotted;
+    background-color: #000000;
+}
+article{
+    color:white;
+    background-color:purple;
+    padding: 105px;
+    margin:100px;
+    border-radius:100%;
+}

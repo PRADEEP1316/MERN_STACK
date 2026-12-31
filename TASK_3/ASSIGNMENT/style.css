@@ -1,0 +1,65 @@
+
+/* element selector */
+p{
+    color:white;
+}
+
+body{
+    background-color:#FF7F50;
+}
+
+
+/* using id selectors */
+#para{
+    color:green;
+}
+
+#bglime{
+    background-color:#72FF72;
+}
+
+/* using class selectors */
+
+.paragraph{
+    color:rgb(0, 0, 0);
+    font-size:25px;
+}
+
+
+.show{
+    color:black;
+    font-size:25px;
+}
+
+    /* heading h2 styling */
+.red-text{
+    color:red;
+}
+
+.head{
+    color:darkblue;
+}
+
+/* Unordered List 1st and 2nd line link text*/
+/* Using direct child Selectors */
+
+ul li:nth-child(1) a{
+    color:blue;
+    background:yellow;
+}
+ul li:nth-child(2) a{
+    color: blue;
+    background:rgba(0, 0, 255, 0.308);
+}
+ul li {
+    color:white;
+}
+
+/* Ordered List 2nd and 3rd line */
+/* Using direct child Selectors */
+ol li:nth-child(2){
+    color:blue;
+}
+ol li:nth-child(3){
+    color:red;
+}
